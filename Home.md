@@ -26,4 +26,34 @@ Installed RAM | 4,00 GB
 Device ID | 218211F6-E347-4415-9230-F2810133F766
 Product ID | 00454-10000-00001-AA205
 System type | 64-bit operating system, x64-based processor
-Pen and touch | No pen or touch input is available for this display
+
+### Asennetut roolit
+
+Kone on metsän ensimmäinen kontrolleri. Siinä on seuraavat roolit
+
+1. Active Directory Domain Services
+2. Domain Name Services
+
+ADDS:n asetukset ovat seuraavat:
+
+```powershell
+#
+# Windows PowerShell script for AD DS Deployment
+#
+
+Import-Module ADDSDeployment
+Install-ADDSForest `
+-CreateDnsDelegation:$false `
+-DatabasePath "C:\Windows\NTDS" `
+-DomainMode "WinThreshold" `
+-DomainName "systemmaintenance.intra" `
+-DomainNetbiosName "SYSTEMMAINTENAN" `
+-ForestMode "WinThreshold" `
+-InstallDns:$true `
+-LogPath "C:\Windows\NTDS" `
+-NoRebootOnCompletion:$false `
+-SysvolPath "C:\Windows\SYSVOL" `
+-Force:$true
+
+
+```
