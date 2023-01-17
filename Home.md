@@ -54,6 +54,6 @@ Install-ADDSForest `
 -NoRebootOnCompletion:$false `
 -SysvolPath "C:\Windows\SYSVOL" `
 -Force:$true
-
-
 ```
+
+AD-asennus luo myös DNS-palvelimen siihen lisätään **forwarder**-asetukset luokan DNS-palvelimiin seuraavalla tavalla: IPAddress          : {10.66.0.2, 10.66.0.3}
