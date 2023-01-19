@@ -60,5 +60,6 @@ AD-asennus luo myös DNS-palvelimen. DNS-asetukset **forwarder**-asetukset luoka
 Forwarder-palvelimina toimivat siis Rasekon sisäiset DNS-palvelimet
 
 AD-palautussalasana = Q2werty
-
+Powershell
 Export-Csv (comma separated values)
+Export-Csv -Path C:\Users\mika.vainio.adm\Documents\forwarders.txt -Encoding Unicode
