@@ -57,3 +57,8 @@ Install-ADDSForest `
 ```
 
 AD-asennus luo myös DNS-palvelimen. DNS-asetukset **forwarder**-asetukset luokan DNS-palvelimiin seuraavalla tavalla: IPAddress          : {10.66.0.2, 10.66.0.3} Get-DnsServerForwarder | Out-GridView
+Forwarder-palvelimina toimivat siis Rasekon sisäiset DNS-palvelimet
+
+AD-palautussalasana = Q2werty
+
+Export-Csv (comma separated values)
