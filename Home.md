@@ -65,4 +65,4 @@ Export-Csv (comma separated values)
 Export-Csv -Path C:\Users\mika.vainio.adm\Documents\forwarders.txt -Encoding Unicode
 
 Excel -> Data -> conver from txt/csv
-Import-Csv -Path C:\Users\mika.vainio.adm\Documents\NewUsers.csv -Delimiter ";" -Encoding Default | Out-GridView
+Import-Csv -Path C:\Users\mika.vainio.adm\Documents\NewUsers.csv -Delimiter "," -Encoding Default | Out-GridView ## ,/;
