@@ -62,9 +62,8 @@ Forwarder-palvelimina toimivat siis Rasekon sisäiset DNS-palvelimet
 AD-palautussalasana = Q2werty
 
 DNS-vyöhykkeet ovat seuraavat:
-
+| DNS-objekti | Ip-osoite |
 |---|---|
-HostName | RecordData
 jtad1 | 192.168.192.10
 JTAD2 | 192.168.192.11
 linuxtesti | 192.168.192.60
