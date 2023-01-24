@@ -63,6 +63,12 @@ AD-palautussalasana = Q2werty
 
 DNS-vyöhykkeet ovat seuraavat:
 
+|---|---|
+HostName|RecordData
+jtad1|192.168.192.10
+JTAD2|192.168.192.11
+linuxtesti|192.168.192.60
+postgresql|192.168.192.50
 
 Powershell
 Export-Csv (comma separated values)
