@@ -103,11 +103,11 @@ Hyväksytään GDAL_DATA
 pgAdmin | Q2werty
 
 Palvelua varten DNS-palvelimelle luotiin aliastietue 
-`postgresql.sysmaintenance.intra
+`postgresql.sysmaintenance.intra`
 
 Palvelua varten DNS-palvelimelle luotiin aliastietue ´192.168.192.0/24´ osoitteista. Windows-palomuuriin on tehty sääntö, joka sallii liikenteen TCP-porttiin 5432 kaikista IP-osoitteista.
 
-Yhteyksien sallimiseksi ´pg_hba.conf´ tiedostoon lisättiin sääntö:
+Yhteyksien sallimiseksi `pg_hba.conf` tiedostoon lisättiin sääntö:
 
 
 `# TYPE  DATABASE        USER            ADDRESS                 METHOD`
