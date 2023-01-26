@@ -70,44 +70,28 @@ linuxtesti | 192.168.192.60
 postgresql | 192.168.192.50
 
 
-#PostgreSQL-tietokantapalvelin
+# PostgreSQL-tietokantapalvelin
 **ADMINWS**-koneeseen on asennettu PostgreSQL 15 **EDB**-jakeluna. Palvelimeen tehtiin seuraavat asetukset:
 
 Asennuskansio C:\Program Files\PostgreSQL\15
 Tietokannat asennetaan C:\Program Files\PostgreSQL\15\data
 
-Pääkäyttäjätunnus | postgres
-Salasana | Q2werty
-
-Datapalvelinportti | 5432
-
-Locale: 
-
-Problem step recorder
-
-Installation Directory: C:\Program Files\PostgreSQL\15
-Server Installation Directory: C:\Program Files\PostgreSQL\15
-Data Directory: C:\Program Files\PostgreSQL\15\data
-Database Port: 5432
-Database Superuser: postgres
-Operating System Account: NT AUTHORITY\NetworkService
-Database Service: postgresql-x64-15
-Command Line Tools Installation Directory: C:\Program Files\PostgreSQL\15
-pgAdmin4 Installation Directory: C:\Program Files\PostgreSQL\15\pgAdmin 4
-Stack Builder Installation Directory: C:\Program Files\PostgreSQL\15
-Installation Log: C:\Users\MikaV\AppData\Local\Temp\install-postgresql.log
+* Pääkäyttäjätunnus | postgres
+* Salasana | Q2werty
+* TCP-portti | 5432
 
 Stackbuilderista valitaan seuraavat komponentit
 
-EDB Language Pack v3.0-3
-Npsql v3.2.6.3
+* EDB Language Pack v3.0-3
+* Npsql v3.2.6.3
+* pgAgent service tunnus | postgres
+* salasana | Q2werty
 
-pgAgent service tunnus | postgres
-salasana | Q2werty
+* PostgreSQL Bouncer tunnus | postgres
+* salasana | Q2werty
+* Portti | 6432
 
-PostgreSQL Bouncer tunnus | postgres
-salasana | Q2werty
-Portti | 6432
+* Ajurit JDBC, ODBC 64 b sekä .net
 
 PostGIS (paikkatieto lisäosa)
 Asennetaan Spatial Database
@@ -115,7 +99,6 @@ Database Name | postgis_33_sample
 
 Hyväksytään PROJ_LB (projektiokirjasto maapallosta) Ympäristötieto windowsiin
 Hyväksytään GDAL_DATA
-Otetaan RASTERI käyttöön
 
 pgAdmin | Q2werty
 
