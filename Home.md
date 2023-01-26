@@ -103,7 +103,7 @@ Hyväksytään GDAL_DATA
 pgAdmin | Q2werty
 
 Palvelua varten DNS-palvelimelle luotiin aliastietue 
-´postgresql.sysmaintenance.intra´
+`postgresql.sysmaintenance.intra`
 
 Powershell
 Export-Csv (comma separated values)
