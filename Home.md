@@ -1,6 +1,7 @@
 # Järjestelmätuen palvelinympäristön dokumentaatio.
 
-Palvelimet on toteutettu virtualisoituna **VMware**-alustalle. Sen rakenne on seuraava: https://github.com/TeroTuominen/Jtuki/blob/main/docs/pictures/Luokanverkko.drawio.png)
+Palvelimet on toteutettu virtualisoituna **VMware**-alustalle. Sen rakenne on seuraava:
+![Verkkokaavio](https://github.com/TeroTuominen/Jtuki/blob/main/docs/pictures/Luokanverkko.drawio.png)
 
 ## JTAD1
 
