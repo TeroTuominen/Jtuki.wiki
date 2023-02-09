@@ -42,17 +42,17 @@ ADDS:n asetukset ovat seuraavat:
 #
 
 Import-Module ADDSDeployment
-Install-ADDSForest `
--CreateDnsDelegation:$false `
--DatabasePath "C:\Windows\NTDS" `
--DomainMode "WinThreshold" `
--DomainName "systemmaintenance.intra" `
--DomainNetbiosName "SYSTEMMAINTENAN" `
--ForestMode "WinThreshold" `
--InstallDns:$true `
--LogPath "C:\Windows\NTDS" `
--NoRebootOnCompletion:$false `
--SysvolPath "C:\Windows\SYSVOL" `
+Install-ADDSForest
+-CreateDnsDelegation:$false
+-DatabasePath "C:\Windows\NTDS"
+-DomainMode "WinThreshold"
+-DomainName "systemmaintenance.intra"
+-DomainNetbiosName "SYSTEMMAINTENAN"
+-ForestMode "WinThreshold"
+-InstallDns:$true
+-LogPath "C:\Windows\NTDS"
+-NoRebootOnCompletion:$false
+-SysvolPath "C:\Windows\SYSVOL"
 -Force:$true
 ```
 
