@@ -1,5 +1,5 @@
 # NGINX-palvelin
-Web-palveluita ja niiden kuormituksen tasausta varten järjestelmään lisättiin NGINX-palvelin. Se toimii sekä web-palvelimena että välityspalvelimena (reverse proxy) kahteen muuhun www-palvelimeen.
+Web-palveluita ja niiden kuormituksen tasausta varten järjestelmään lisättiin NGINX-palvelin. Se toimii sekä web-palvelimena että välityspalvelimena (reverse proxy) kahteen muuhun www-palvelimeen. Fyysiset yhteydet on merkitty mustalla, loogiset yhteydet on merkkitty punaisella.
 
 ![https://github.com/TeroTuominen/Jtuki/blob/main/docs/pictures/Nginx.drawio.png](https://github.com/TeroTuominen/Jtuki/blob/main/docs/pictures/Nginx.drawio.png)
 
