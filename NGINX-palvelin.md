@@ -18,3 +18,14 @@ location url-määritys, esim location /service määrittelee mihin hakemistoon 
 alias ohjaus toiseen hakemistoon location määrityksen yhdeydessä
 try_files määritys, minkä nimisiä tiedostoja voidaan käyttää url:n lataamiseen
 upstream välityspalvelu
+
+
+
+## Taustapalvelimet
+Kuormituksen tasausta varten luotiin 2 kpl Apache 2 -webpalvelimia. Ensimmäisessä palvelimessa käyttöjärjestelmänä on Debian 11 ja toisessa Linux Mint 21 Vanessa. Apache 2 -palvelinten konfiguraatiotiedostojen ja www root -hakemistojen polut ilmenenävät seuraavasta taulukosta:
+
+| Palvelin | Hakemisto/tiedosto | Polku |
+|'''|'''|'''|
+ww1 | ww root | var/www/html
+ww2 | apache2.conf | /etc/apache2/apache2.conf
+ww2 | apache2.conf | /etc/apache2/apache2.conf
