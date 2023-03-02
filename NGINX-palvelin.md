@@ -34,3 +34,19 @@ ww2 | apache2.conf | /etc/apache2/apache2.conf
 ww2 | port.conf | /etc/apache2/port.conf
 
 Molemmat palvelimet käyttävät oletus http (80) ja https (443) portteja
+
+Sivustojen ylläpitoa varten koneisiin asennettiin Webmin-sovellus. Linux Mint 21 -versio vaatii paketin asentamisen lataamalla asennustiedoston erikseen.
+
+Latauksen jälkeen se asennetaan komennolla sudo apt-get install ./webmin_2.013_all.deb
+
+Debian koneeseen webmin asennetaan seuraavasti
+
+
+apt-get install curl
+
+curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh
+
+sh setup-repos.sh
+
+apt-get install webmin
+
