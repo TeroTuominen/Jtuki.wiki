@@ -26,6 +26,10 @@ Kuormituksen tasausta varten luotiin 2 kpl Apache 2 -webpalvelimia. Ensimmäises
 
 | Palvelin | Hakemisto/tiedosto | Polku |
 |'''|'''|'''|
-ww1 | ww root | var/www/html
+ww1 | www root | var/www/html
+ww1 | apache2.conf | /etc/apache2/apache2.conf
+ww1 | port.conf | /etc/apache2/port.conf
+
+ww2 | www root | var/www/html
 ww2 | apache2.conf | /etc/apache2/apache2.conf
-ww2 | apache2.conf | /etc/apache2/apache2.conf
+ww2 | port.conf | /etc/apache2/port.conf
