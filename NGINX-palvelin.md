@@ -147,10 +147,10 @@ Tomcat-pääkäyttöä varten on tehty seuraava lisäys 'tomcat.users.xml'-tiedo
 <role rolename="admin"/>
 <role rolename="admin-gui"/>
 <role rolename="manager"/>
-<role rolename="manager-gui">
+<role rolename="manager-gui"/>
 
 <user username="terot" password="Q2werty" roles="admin,admin-gui,manager,manager-gui"/>
-</tomcat-users>
+
 ```
 
 <Context antiResourceLocking="false" privileged="true" >
