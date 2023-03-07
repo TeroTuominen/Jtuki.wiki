@@ -127,7 +127,7 @@ Latauksen jälkeen se asennetaan komennolla sudo apt-get install ./webmin_2.013_
 
 Debian koneeseen webmin asennetaan seuraavasti
 
-
+```
 apt-get install curl
 
 curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/setup-repos.sh
@@ -135,4 +135,9 @@ curl -o setup-repos.sh https://raw.githubusercontent.com/webmin/webmin/master/se
 sh setup-repos.sh
 
 apt-get install webmin
+```
+
+### Tomcat
+Javal-pohjaisia web-sovelluksia varten järjestelmään kuuluu **Tomcat**-palvelin. Se asennetaan seuraavan ohjeen mukaisesti [https://www.linuxtuto.com/how-to-install-tomcat-10-on-debian-11/](https://www.linuxtuto.com/how-to-install-tomcat-10-on-debian-11/) Ohjeessa asennetaan versio, jota ei enää ole saatavilla, **wget**-komento muutetaan muotoon: "wget https://downloads.apache.org/tomcat/tomcat-10/v10.1.7/bin/apache-tomcat-10.1.7.tar.gz"
+Vastaavasti paketin purkukomentoon muutetaan paketin: "tar xpvf apache-tomcat-10.1.7.tar.gz -C /opt/tomcat --strip-components=1"
 
