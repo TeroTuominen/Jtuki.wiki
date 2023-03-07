@@ -33,7 +33,7 @@ ww2 | www root | var/www/html
 ww2 | apache2.conf | /etc/apache2/apache2.conf
 ww2 | port.conf | /etc/apache2/port.conf
 
-Molemmat palvelimet käyttävät oletus http (80) ja https (443) portteja.
+Molemmat palvelimet käyttävät http-porttina 8080-porttia. Salatun liikenteen (443) portit on otettu pois käytöstä, koska taustapalvelun liikenteen salaaminen lisää latausviivettä. Tarvittaessa NGINX-palvelimella voi asentaa varmenteen ja ottaa salauksen käyttöön. Sivustojen ylläpitäjää varten koneisiin Webmin-sovellus, joka kuuntelee TCP-porttia 10000.
 
 ```
 user www-data;
