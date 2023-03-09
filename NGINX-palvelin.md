@@ -177,5 +177,5 @@ sudo unzip geoserver-2.21.4-war.zip -d /var/lib/tomcat9/webapps
 
 Tiedoston purkamisen jälkeen Tomcat-palvelu käynnistetään uudelleen: sudo systemctl restart tomcat9
 
-Geoserver vastaa osoitteesta 192.168.192.75:8080/geoserver tai palvelimen paikallisesta osoitteesta localhost:8080/geoserver. Geoserverin pääkäyttötunnus on admin ja sen salasanksi on muutettu Q2werty
+Geoserver vastaa osoitteesta 192.168.192.75:8080/geoserver tai palvelimen paikallisesta osoitteesta localhost:8080/geoserver. Geoserverin pääkäyttötunnus on admin ja sen salasanaksi on muutettu Q2werty
 
