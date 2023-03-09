@@ -161,5 +161,12 @@ Tomcat-pääkäyttöä varten on tehty seuraava lisäys 'tomcat.users.xml'-tiedo
   <Manager sessionAttributeValueClassNameFilter="java\.lang\.(?:Boolean|Integer>
 </Context>
 
+Tomcatin päälle asennettiin geoserver. Geoserver versio 2.21.4 ladattiin Geoserverin virallisilta sivuilta war.zip-muodossa.
+
+Paketti tulee purkaa oikeaan hakemistoon joka on /var/lib/tomcat9/webapps
+```
+sudo unzip geoserver-2.21.4-war.zip -d /var/lib/tomcat9/webapps
+```
+
 
 
