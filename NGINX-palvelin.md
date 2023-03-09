@@ -138,8 +138,19 @@ apt-get install webmin
 ```
 
 ### Tomcat
-Java-pohjaisia web-sovelluksia varten järjestelmään kuuluu **Tomcat**-palvelin. Se asennetaan seuraavan ohjeen mukaisesti [https://itslinuxfoss.com/how-to-install-tomcat-nine-on-debian-eleven/](https://itslinuxfoss.com/how-to-install-tomcat-nine-on-debian-eleven/) 
+Java-pohjaisia web-sovelluksia varten järjestelmään kuuluu **Tomcat**-palvelin. Se asennetaan seuraavan ohjeen mukaisesti [https://itslinuxfoss.com/how-to-install-tomcat-nine-on-debian-eleven/](https://itslinuxfoss.com/how-to-install-tomcat-nine-on-debian-eleven/)
 
+sudo ufw allow 8080
+sudo apt update
+sudo apt upgrade -y
+sudo apt install default-jdk
+sudo apt install tomcat9 -y
+sudo groupadd tomcat9
+sudo useradd -s /bin/false -g tomcat9 -d /etc/tomcat9 tomcat9
+sudo systemctl start tomcat9
+sudo systemctl status tomcat9
+
+sudo nano /etc/tomcat9/tomcat-users.xml
 Tomcat-pääkäyttöä varten on tehty seuraava lisäys 'tomcat.users.xml'-tiedostoon:
 ```
 
@@ -159,6 +170,10 @@ Tomcat-pääkäyttöä varten on tehty seuraava lisäys 'tomcat.users.xml'-tiedo
          allow="127\.\d+\.\d+\.\d+|::1|0:0:0:0:0:0:0:1|192.168.192.d+" />
   <Manager sessionAttributeValueClassNameFilter="java\.lang\.(?:Boolean|Integer>
 </Context>
+
+sudo systemctl restart tomcat9 
+
+sudo apt install tomcat9-admin
 
 Tomcatin päälle asennettiin geoserver. Geoserver versio 2.21.4 ladattiin Geoserverin virallisilta sivuilta war.zip-muodossa. [https://geoserver.org/release/maintain/](https://geoserver.org/release/maintain/)
 
