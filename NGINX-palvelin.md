@@ -7,7 +7,7 @@ Organisaation ulkopuolelle näkyväksi web-palvelimeksi määritellään NGINX-p
 
 Palvelimen asetuksista
 
-Palvelimen asetusten osalta tärkein tiedosto on nginz.conf. Se määrittelee palvelimen käyttämät hakemistot ja tiedostotyypit sekä käytössä olevat osoitteet ja porttinumerot. Tiedostossa on joukko määreitä (directive), joilla palvelimen toimintaa ohjataan. Seuraavassa taulukossa on tärkeimmät määritteet:
+Palvelimen asetusten osalta tärkein tiedosto on nginx.conf. Se määrittelee palvelimen käyttämät hakemistot ja tiedostotyypit sekä käytössä olevat osoitteet ja porttinumerot. Tiedostossa on joukko määreitä (directive), joilla palvelimen toimintaa ohjataan. Seuraavassa taulukossa on tärkeimmät määritteet:
 
 Määre
 include kirjaston tai tiedoston lataus osaksi konfiguraatiota, esim. include mime.types lataa määrityksen erilaisista tunnistettavista tiedostotyypeistä
@@ -138,7 +138,7 @@ apt-get install webmin
 ```
 
 ### Tomcat
-Javal-pohjaisia web-sovelluksia varten järjestelmään kuuluu **Tomcat**-palvelin. Se asennetaan seuraavan ohjeen mukaisesti [https://www.linuxtuto.com/how-to-install-tomcat-10-on-debian-11/](https://www.linuxtuto.com/how-to-install-tomcat-10-on-debian-11/) Ohjeessa asennetaan versio, jota ei enää ole saatavilla, **wget**-komento muutetaan muotoon: "wget https://downloads.apache.org/tomcat/tomcat-10/v10.1.7/bin/apache-tomcat-10.1.7.tar.gz"
+Java-pohjaisia web-sovelluksia varten järjestelmään kuuluu **Tomcat**-palvelin. Se asennetaan seuraavan ohjeen mukaisesti [https://www.linuxtuto.com/how-to-install-tomcat-10-on-debian-11/](https://www.linuxtuto.com/how-to-install-tomcat-10-on-debian-11/) Ohjeessa asennetaan versio, jota ei enää ole saatavilla, **wget**-komento muutetaan muotoon: "wget https://downloads.apache.org/tomcat/tomcat-10/v10.1.7/bin/apache-tomcat-10.1.7.tar.gz"
 Vastaavasti paketin purkukomentoon muutetaan paketin: "tar xpvf apache-tomcat-10.1.7.tar.gz -C /opt/tomcat --strip-components=1"
 
 Tomcat-pääkäyttöä varten on tehty seuraava lisäys 'tomcat.users.xml'-tiedostoon:
