@@ -161,7 +161,7 @@ Tomcat-pääkäyttöä varten on tehty seuraava lisäys 'tomcat.users.xml'-tiedo
   <Manager sessionAttributeValueClassNameFilter="java\.lang\.(?:Boolean|Integer>
 </Context>
 
-Tomcatin päälle asennettiin geoserver. Geoserver versio 2.21.4 ladattiin Geoserverin virallisilta sivuilta war.zip-muodossa.
+Tomcatin päälle asennettiin geoserver. Geoserver versio 2.21.4 ladattiin Geoserverin virallisilta sivuilta war.zip-muodossa. [https://geoserver.org/release/maintain/](https://geoserver.org/release/maintain/)
 
 Paketti tulee purkaa oikeaan hakemistoon joka on /var/lib/tomcat9/webapps
 
@@ -169,5 +169,7 @@ Paketti tulee purkaa oikeaan hakemistoon joka on /var/lib/tomcat9/webapps
 sudo unzip geoserver-2.21.4-war.zip -d /var/lib/tomcat9/webapps
 ```
 
+Tiedoston purkamisen jälkeen Tomcat-palvelu käynnistetään uudelleen: sudo systemctl restart tomcat9
 
+Geoserver vastaa osoitteesta 192.168.192.75:8080/geoserver tai palvelimen paikallisesta osoitteesta localhost:8080/geoserver. Geoserverin pääkäyttötunnus on admin ja sen salasanksi on muutettu Q2werty
 
