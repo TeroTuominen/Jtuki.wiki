@@ -139,8 +139,8 @@ apt-get install webmin
 
 ### Tomcat
 Java-pohjaisia web-sovelluksia varten järjestelmään kuuluu **Tomcat**-palvelin. Se asennetaan seuraavan ohjeen mukaisesti [https://itslinuxfoss.com/how-to-install-tomcat-nine-on-debian-eleven/](https://itslinuxfoss.com/how-to-install-tomcat-nine-on-debian-eleven/)
-
-sudo ufw allow 8080
+```
+#sudo ufw allow 8080 (Jos palomuuri käytössä tehdään palomuuriin reikä Tomcatille.)
 sudo apt update
 sudo apt upgrade -y
 sudo apt install default-jdk
@@ -149,7 +149,7 @@ sudo groupadd tomcat9
 sudo useradd -s /bin/false -g tomcat9 -d /etc/tomcat9 tomcat9
 sudo systemctl start tomcat9
 sudo systemctl status tomcat9
-
+```
 sudo nano /etc/tomcat9/tomcat-users.xml
 Tomcat-pääkäyttöä varten on tehty seuraava lisäys 'tomcat.users.xml'-tiedostoon:
 ```
