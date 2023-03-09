@@ -171,6 +171,11 @@ Tomcatin päälle asennettiin geoserver. Geoserver versio 2.21.4 ladattiin Geose
 
 Paketti tulee purkaa oikeaan hakemistoon joka on /var/lib/tomcat9/webapps
 
+Käytössä olevassa Debian 11 versiossa ei ole unzippiä, se haetaan komennolla:
+```
+sudo apt install unzip
+```
+
 ```
 sudo unzip geoserver-2.21.4-war.zip -d /var/lib/tomcat9/webapps
 ```
