@@ -114,7 +114,7 @@ server {
 	root /var/www/sysmaintenance;
 	
 	# Redirect to backend servers
-	location /geo {
+	location /map {
 	proxy_pass http://backendserver/geo;
 		}
 	}
