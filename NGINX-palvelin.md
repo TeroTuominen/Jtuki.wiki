@@ -163,14 +163,6 @@ Tomcat-pääkäyttöä varten on tehty seuraava lisäys 'tomcat.users.xml'-tiedo
 
 ```
 
-<Context antiResourceLocking="false" privileged="true" >
-  <CookieProcessor className="org.apache.tomcat.util.http.Rfc6265CookieProcesso>
-                   sameSiteCookies="strict" />
-  <Valve className="org.apache.catalina.valves.RemoteAddrValve"
-         allow="127\.\d+\.\d+\.\d+|::1|0:0:0:0:0:0:0:1|192.168.192.d+" />
-  <Manager sessionAttributeValueClassNameFilter="java\.lang\.(?:Boolean|Integer>
-</Context>
-
 sudo systemctl restart tomcat9 
 
 sudo apt install tomcat9-admin
