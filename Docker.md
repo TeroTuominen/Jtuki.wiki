@@ -9,8 +9,8 @@ mutta yleensä lataus ja docker-kontin luominen tehdään komentoriviltä.
 Tärkeimmät komennot löytyvät seuraavasta kuvasta: ![Docker-komennot](https://raw.githubusercontent.com/sangam14/dockercheatsheets/master/dockercheatsheet8.png)
 
 ## Trillium Notes
-Trillion Notes -palvelinta käytettään docker-kontin kautta. Trillium käyttää porttia `8000` , joka on jo Tomcat-palvelimen käytössä. Portti uudelleen ohjataan porttiin `9000`.
+Triliun Notes -palvelinta käytettään docker-kontin kautta. Trillium käyttää porttia `8000` , joka on jo Tomcat-palvelimen käytössä. Portti uudelleen ohjataan porttiin `9000`.
 
 ### Asennus
-Trillium Notes -palvelimen image asennetaan komennolla `docker pull zadam/trillion`.
-Siitä luodaan kontti komennolla docker run -p 9000:8000 trillium.
+Trilium Notes -palvelimen image asennetaan komennolla `docker pull zadam/trilium`.
+Siitä luodaan kontti komennolla docker run -p 9000:8000 trilium.
