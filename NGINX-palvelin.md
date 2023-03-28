@@ -101,7 +101,7 @@ http {
 	include /etc/nginx/conf.d/*.conf;
 	#include /etc/nginx/sites-enabled/*;
 
-        # Backend server definitions
+       # Backend server definitions
 
         upstream backendserver {
                 server www1.sysmaintenance.intra:8080;
@@ -120,6 +120,9 @@ http {
 
                 location /geo {
                         proxy_pass http://192.168.192.75:8080/geoserver;
+                }
+                location /notes {
+                        proxy_pass http://192.168.192.70:9000;
                 }
         }
 }
