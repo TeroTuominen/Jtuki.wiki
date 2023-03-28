@@ -101,23 +101,27 @@ http {
 	include /etc/nginx/conf.d/*.conf;
 	#include /etc/nginx/sites-enabled/*;
 
-	# Backend server definitions
+        # Backend server definitions
 
-upstream backendserver {
-	server www1.sysmaintenance.intra:8080;
-	server www2.sysmaintenance.intra:8080;
-}
+        upstream backendserver {
+                server www1.sysmaintenance.intra:8080;
+                server www2.sysmaintenance.intra:8080;
+        }
 
-	# Server definitions
-server {	
-	listen 80;
-	root /var/www/sysmaintenance;
-	
-	# Redirect to backend servers
-	location /map {
-	proxy_pass http://backendserver/geo;
-		}
-	}
+        # Server definitions
+        server {        
+        listen 80;
+        root /var/www/sysmaintenance;
+
+                # Redirect to backend servers
+                location /map {
+                        proxy_pass http://backendserver/geo;
+                }       
+
+                location /geo {
+                        proxy_pass http://192.168.192.75:8080/geoserver;
+                }
+        }
 }
 ```
 
