@@ -5,8 +5,8 @@ SQL Server -palveluita varten luotiin seuraavat käyttäjätunnukset
 
 Named Pipes otettiin käyttöön.
 
-|Hakemisto|Käyttötarkoitus|
-
+| Hakemisto | Käyttötarkoitus|
+|---|---|
  C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Backup
  COLLATION: Finnish_Swedish_CS_AS
  C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Config
