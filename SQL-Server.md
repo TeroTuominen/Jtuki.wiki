@@ -7,8 +7,7 @@ Named Pipes otettiin käyttöön.
 
 | Hakemisto | Käyttötarkoitus|
 |---|---|
- C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Backup
- COLLATION: Finnish_Swedish_CS_AS
- C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Config
- C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Data
- C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Log
+C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Backup
+C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Config
+C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Data
+C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Log
