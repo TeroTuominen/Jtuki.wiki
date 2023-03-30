@@ -20,4 +20,8 @@ SQL Server -palveluita varten luotiin seuraavat käyttäjätunnukset, joiden sal
 * SQL Server Service
 
 Named Pipes otettiin käyttöön. Koneelle määriteltiin kiinteä IP-osoite 192.168.192.85. Palvelin käyttää TCP-oletusporttia '1433' ja palomuuriin lisättiiin sääntö `SQL Server`, joka sallii liikenteen kaikista lähiverkon `192.168.192.0/24` osoitteista.
+
+Palvelimen uudelleenasennus voidaan tehdä konfiguraatio tiedostona avulla:
 [https://github.com/TeroTuominen/Jtuki/blob/main/docs/pictures/Summary_SQL-server1_20230329_233120.txt](https://github.com/TeroTuominen/Jtuki/blob/main/docs/pictures/Summary_SQL-server1_20230329_233120.txt)
+
+
