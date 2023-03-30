@@ -12,7 +12,7 @@ C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Config
 C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Data
 C:\Program Files\Microsoft SQL Server\MSAS15.MSSQLSERVER\OLAP\Log
 
-SQL Server -palveluita varten luotiin seuraavat käyttäjätunnukset, joiden salasana on Q2werty
+SQL Server -palveluita varten luotiin seuraavat AD-käyttäjätunnukset, joiden salasana on Q2werty
 * SQL Agent
 * SQL Analysis Service
 * SQL Integration
