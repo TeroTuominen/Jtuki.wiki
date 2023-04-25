@@ -1,4 +1,4 @@
-```
+```sql
 -- Luodaan tarvittavat palvelintason tilapäistunnukset Master-tietokannassa
 USE master;
 GO
