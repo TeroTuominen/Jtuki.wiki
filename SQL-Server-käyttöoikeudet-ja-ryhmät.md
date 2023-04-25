@@ -1,3 +1,4 @@
+```
 -- Luodaan tarvittavat palvelintason tilapäistunnukset Master-tietokannassa
 USE master;
 GO
@@ -39,6 +40,7 @@ REVERT;
 
 -- Palataan takaisin pääkäyttäjäksi
 REVERT;
+```
 
 SQL Server mahdollistaa käyttöoikeuksien myöntämisen lukuisilla eri tavoilla ja niiden yhdistelmillä. Seuraavassa taulukossa on tärkeimmät termit:
 
