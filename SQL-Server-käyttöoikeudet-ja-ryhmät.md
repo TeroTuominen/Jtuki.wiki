@@ -1,3 +1,45 @@
+-- Luodaan tarvittavat palvelintason tilapäistunnukset Master-tietokannassa
+USE master;
+GO
+
+-- Luodaan testauksessa tarvittava palvelintason käyttäjätunnukset
+CREATE LOGIN pomo_login WITH PASSWORD = 'Q2werty';  
+CREATE LOGIN duunari_login WITH PASSWORD = 'Q2werty';  
+GO
+
+-- Vaihdetaan HR-tietokantaan
+USE HR;
+GO
+
+-- Luodaan tietokantatason käyttäjätunnukset
+CREATE USER pomo_user FOR LOGIN pomo_login;  
+CREATE USER duunari_user FOR LOGIN duunari_login;  
+GO  
+-- Annetaan IMPERSONATE-oikeus on duunari_user-käyttäjänä esiintymiseen pomo_user-käyttäjälle  .  
+GRANT IMPERSONATE ON USER:: duunari_user TO pomo_user;  
+GO
+
+-- Näytetään käyttjän järjestelmätunnus ja tietokantatason käyttäjätunnus (Admin käyttäjä).  
+SELECT SUSER_NAME(), USER_NAME();
+
+-- Suoritetaan komento pomona käyttäen login-tunnusta
+EXECUTE AS LOGIN = 'pomo_login'; 
+
+-- Näytetään käyttäjätiedot  
+SELECT SUSER_NAME(), USER_NAME();  
+
+-- Suoritetaan komento duunarina
+EXECUTE AS USER = 'duunari_user';
+
+-- Näytetään käyttäjätiedot  
+SELECT SUSER_NAME(), USER_NAME();
+
+-- Palataan takaisin pomoksi
+REVERT;
+
+-- Palataan takaisin pääkäyttäjäksi
+REVERT;
+
 SQL Server mahdollistaa käyttöoikeuksien myöntämisen lukuisilla eri tavoilla ja niiden yhdistelmillä. Seuraavassa taulukossa on tärkeimmät termit:
 
 | Termi | Selitys |
