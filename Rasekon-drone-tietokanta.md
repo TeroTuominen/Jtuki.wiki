@@ -10,3 +10,6 @@ webodm
 
 https://www.opendronemap.org/webodm/download/
 docker image webodm
+
+
+DJI GS PRO
