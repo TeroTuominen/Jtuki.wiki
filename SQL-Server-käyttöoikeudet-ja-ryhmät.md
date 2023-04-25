@@ -4,7 +4,7 @@ SQL Server mahdollistaa käyttöoikeuksien myöntämisen lukuisilla eri tavoilla
 |---|---|
 Principal | Entiteetti, jolla annetaan käyttöoikeuksia
 Securable | Tietokantaobjekti jota käyttöoikeudet koskevat
-Login | Tietokantapalintason (instance) käyttäjätunnus
+Login | Tietokantapalvelintason (instance) käyttäjätunnus
 User | Tietokantatason (database) käyttäjätunnus
 Server role | Palvelintason (instance) käyttäjäryhmä
 Database role | Tietokantatason (database) käyttäjäryhmä
