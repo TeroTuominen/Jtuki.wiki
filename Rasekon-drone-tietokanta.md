@@ -1,7 +1,7 @@
 Paikkakuvakanta johon laitetaan ilmakuvat jotka otetaan dronella. Kiinteistöhoitajatutkinnon opiskelijoiden käyttöön.
 
 Palvelin jossa ilmakuvatietokannat.
-Palvelin jossa karrakuvat.
+Palvelin jossa karttakuvat.
 
 Dockeriin graafinen käyttöliittymä
 Windows Työasema jolla otetaan kiinni dockeriin ja ilmakuvatietokantoihin.
