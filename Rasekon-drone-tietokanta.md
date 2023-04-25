@@ -1,4 +1,7 @@
 Paikkakuvakanta johon laitetaan ilmakuvat jotka otetaan dronella. Kiinteistöhoitajatutkinnon opiskelijoiden käyttöön.
+Sekuli
+Postgre
+Postgis
 
 Palvelin jossa ilmakuvatietokannat.
 Palvelin jossa karttakuvat.
