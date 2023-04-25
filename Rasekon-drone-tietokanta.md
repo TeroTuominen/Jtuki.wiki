@@ -1,5 +1,6 @@
 Paikkakuvakanta johon laitetaan ilmakuvat jotka otetaan dronella. Kiinteistöhoitajatutkinnon opiskelijoiden käyttöön.
 
+2 x Ubuntu
 
 Sekuli
 Postgre
