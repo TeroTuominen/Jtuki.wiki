@@ -3,8 +3,8 @@ Paikkakuvakanta johon laitetaan ilmakuvat jotka otetaan dronella. Kiinteistöhoi
 Palvelin jossa ilmakuvatietokannat.
 Palvelin jossa karrakuvat.
 
-
-Työasema
+Dockeriin graafinen käyttöliittymä
+Windows Työasema jolla otetaan kiinni dockeriin ja ilmakuvatietokantoihin.
 
 webodm
 
