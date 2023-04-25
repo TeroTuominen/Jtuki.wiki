@@ -1,3 +1,6 @@
+Käyttöoikeuksien testaaminen
+Käyttöoikeuksien testaamisessa voi käyttää mahdollisuutta esiintyä toisena käyttäjänä. Sysadmin-roolin omaavat käyttäjät voivat suorittaa SQL-komentoja toisena käyttäjänä. Oikeuden voi myös myöntää mille tahansa käyttäjälle. Seuraavassa esimerkissä luodaan kaksi käyttäjätunnusta, joiden avulla testataan myöhemmin käyttöoikeuksia:
+
 ```sql
 -- Luodaan tarvittavat palvelintason tilapäistunnukset Master-tietokannassa
 USE master;
