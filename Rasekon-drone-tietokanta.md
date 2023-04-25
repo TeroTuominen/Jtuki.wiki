@@ -4,4 +4,8 @@ Palvelin jossa ilmakuvatietokannat.
 
 
 Työasema
+
 webodm
+
+https://www.opendronemap.org/webodm/download/
+docker image webodm
