@@ -18,6 +18,9 @@ Ilmakuvakanta, johon laitetaan ilmakuvat jotka otetaan Rasekon dronella. Järjes
 
 # Palvelimet
 
+Windows Server
+* AD-palvelut
+
 Ubuntu 1
 * Docker
 * Graafinen käyttöliittymä Dockeriin
