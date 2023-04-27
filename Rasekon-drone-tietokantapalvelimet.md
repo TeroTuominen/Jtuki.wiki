@@ -1,16 +1,6 @@
-Ilmakuvakanta, johon laitetaan ilmakuvat jotka otetaan Rasekon dronella. Järjestelmä tulee kiinteistöhoitajatutkinnon opiskelijoiden käyttöön.
+Rasekon kiinteistönhoitajatutkinnon opiskelijat tarvitsevat ilmakuvakarttapalvelun.
 
-# Palvelimet
-
-Ubuntu 1
-* docker, graafinen käyttöliittymä dockeriin
-* dockerin konttiin WebODM https://docs.webodm.org/#introduction
-
-Ubuntu 2
-* PostgreSQL, Postgis
-
-
-
+Toteutukseen tarvitaan:
 
 Palvelin jossa ilmakuvatietokannat.
 Palvelin jossa karttakuvat.
@@ -24,4 +14,16 @@ https://www.opendronemap.org/webodm/download/
 docker image webodm
 
 
-DJI GS PRO
+Ilmakuvakanta, johon laitetaan ilmakuvat jotka otetaan Rasekon dronella. Järjestelmä tulee kiinteistöhoitajatutkinnon opiskelijoiden käyttöön.
+
+# Palvelimet
+
+Ubuntu 1
+* docker, graafinen käyttöliittymä dockeriin
+* dockerin konttiin WebODM https://docs.webodm.org/#introduction
+
+Ubuntu 2
+* PostgreSQL, Postgis
+
+w10
+* Qgis, pgAdmin
