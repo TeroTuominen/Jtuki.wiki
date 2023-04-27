@@ -6,8 +6,8 @@ Ubuntu 1
 * docker, graafinen käyttöliittymä dockeriin
 * dockerin konttiin WebODM https://docs.webodm.org/#introduction
 
-# Ubuntu 2
-   PostgreSQL, Postgis
+Ubuntu 2
+* PostgreSQL, Postgis
 
 
 
