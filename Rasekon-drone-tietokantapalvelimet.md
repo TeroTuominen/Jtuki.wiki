@@ -19,11 +19,13 @@ Ilmakuvakanta, johon laitetaan ilmakuvat jotka otetaan Rasekon dronella. Järjes
 # Palvelimet
 
 Ubuntu 1
-* docker, graafinen käyttöliittymä dockeriin
-* dockerin konttiin WebODM https://docs.webodm.org/#introduction
+* Docker
+* Graafinen käyttöliittymä Dockeriin
+* Dockerin konttiin WebODM https://docs.webodm.org/#introduction
 
 Ubuntu 2
-* PostgreSQL, Postgis
+* PostgreSQL
+* Postgis
 
 w10
 * Qgis, pgAdmin
